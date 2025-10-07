@@ -19,14 +19,14 @@ int getNumber(const std::string& prompt) {
         std::cout << prompt;
         std::cin >> input;
         if (!isNumber(input)) {
-            std::cout << "Ошибка! Введите число: ";
+            std::cout << "Error! Enter number: ";
             continue;
         }
         try {
             number = std::stoi(input);
             break;
         } catch (...) {
-            std::cout << "Слишком большое число! Введите другое: ";
+            std::cout << "Very large number! Enter other number: ";
         }
     }
     return number;
