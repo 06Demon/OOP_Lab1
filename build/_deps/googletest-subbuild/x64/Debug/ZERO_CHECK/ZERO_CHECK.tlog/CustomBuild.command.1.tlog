@@ -1,0 +1,10 @@
+^C:\LOBOVIKOV\PROGRAMMING\LABS\OOP\LAB1\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\71CB6790C652913C9E4D09A7437CBB3F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Lobovikov/Programming/labs/OOP/lab1/build/_deps/googletest-subbuild -BC:/Lobovikov/Programming/labs/OOP/lab1/build/_deps/googletest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Lobovikov/Programming/labs/OOP/lab1/build/_deps/googletest-subbuild/googletest-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
